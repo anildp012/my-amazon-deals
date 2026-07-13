@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pick & Pocket — Deals worth your click</title>
+<meta name="description" content="Hand-picked Amazon deals, updated regularly." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <a href="#" class="brand">Pick<span class="dot">&</span>Pocket</a>
+    <ul class="nav-links">
+      <li><a href="#deals">Deals</a></li>
+      <li><a href="#" onclick="return false;">About</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Weekly Amazon picks</span>
+      <h1>Good finds, <em>no noise.</em></h1>
+      <p>A small, hand-checked list of things worth buying — no filler, no fake urgency. Just the deal and the link.</p>
+      <div class="hero-actions">
+        <a href="#deals" class="btn btn-primary">See this week's picks</a>
+      </div>
+    </div>
+    <div class="tag-signature">
+      <div class="tag-label">Today's favourite</div>
+      <div class="tag-price">₹1,299</div>
+      <div class="tag-note">Down from ₹2,199 · checked this morning</div>
+    </div>
+  </div>
+</header>
+
+<div class="disclosure">
+  <div class="wrap">
+    As an Amazon Associate, this site earns from qualifying purchases made through the links below, at no extra cost to you.
+  </div>
+</div>
+
+<main class="wrap" id="deals">
+  <div class="chips" id="chipRow"></div>
+  <h2 class="section-title">This week's picks</h2>
+  <p class="section-sub" id="countLabel">Loading products…</p>
+  <div class="grid" id="productGrid"></div>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <span class="footer-secret" id="secretMark" title="">© <span id="year"></span> Pick & Pocket</span>
+    <span>Prices &amp; availability last checked on the product page at Amazon.in</span>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>

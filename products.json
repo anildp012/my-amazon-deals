@@ -1,0 +1,32 @@
+[
+  {
+    "id": "p1",
+    "title": "Wireless Earbuds with Active Noise Cancellation",
+    "category": "Electronics",
+    "image": "https://m.media-amazon.com/images/I/61c5uOFHDBL._SL1500_.jpg",
+    "price": 1999,
+    "oldPrice": 3499,
+    "link": "https://www.amazon.in/",
+    "badge": "43% OFF"
+  },
+  {
+    "id": "p2",
+    "title": "Stainless Steel Insulated Water Bottle, 1L",
+    "category": "Home",
+    "image": "https://m.media-amazon.com/images/I/61FS6vSMOJL._SL1500_.jpg",
+    "price": 649,
+    "oldPrice": 999,
+    "link": "https://www.amazon.in/",
+    "badge": "Bestseller"
+  },
+  {
+    "id": "p3",
+    "title": "Mechanical Keyboard, Hot-Swappable Switches",
+    "category": "Electronics",
+    "image": "https://m.media-amazon.com/images/I/71qxE7XBSbL._SL1500_.jpg",
+    "price": 3299,
+    "oldPrice": 4999,
+    "link": "https://www.amazon.in/",
+    "badge": "New"
+  }
+]
